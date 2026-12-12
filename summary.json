@@ -1,11 +1,11 @@
 {
-  "updated_at": "11-12-2026 21:32:31",
+  "updated_at": "12-12-2026 13:39:17",
   "generated_by": "github-actions",
-  "github_run_id": "48820215804",
+  "github_run_id": "48950631171",
   "course_count": 1058,
   "numeric_count": 1054,
   "error_count": 4,
-  "total_enrollment": 3959964,
+  "total_enrollment": 3959965,
   "top_courses": [
     {
       "course_id": "noc26_cs161",
@@ -2887,7 +2887,7 @@
     },
     {
       "course_id": "noc26_ee144",
-      "learners_enrolled": 2569,
+      "learners_enrolled": 2570,
       "status": "OK",
       "error": ""
     },
